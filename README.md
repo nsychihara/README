@@ -23,14 +23,3 @@
 ![Full Stack](https://img.shields.io/badge/-Full%20Stack-0D1117?style=for-the-badge&logo=vercel&logoColor=white&logoWidth=60)
 ![DevOps](https://img.shields.io/badge/-DevOps-0D1117?style=for-the-badge&logo=docker&logoColor=white&logoWidth=60)
 ![LLM & RAG](https://img.shields.io/badge/-LLM%20%26%20RAG-0D1117?style=for-the-badge&logo=openai&logoColor=white&logoWidth=60)
-
-
-
----
-
-## Formação Acadêmica
-- **Engenharia da Computação - IFSP Birigui (2022 - 2024)**  
-  _Interrompido_
-
-- **Análise e Desenvolvimento de Sistemas - Unimar (2025 - 2027)**  
-  _Cursando_
